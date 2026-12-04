@@ -2,10 +2,7 @@ package com.zenkai.pe.UniversidadPOO.dto;
 
 import java.math.BigDecimal;
 
-/**
- *
- * @author Oliver Cavsa
- */
+
 public class EmpleadoDTO extends UsuarioDTO{
 
     private BigDecimal sueldo;

@@ -22,4 +22,15 @@ List<Matricula> findMatriculas(
     @Param("estado") EstadoMatricula estado,
     Sort sort
 );
+
+@Query("""
+    SELECT COUNT(m)
+    FROM Matricula m
+    WHERE m.alumno.id_usuario = :idAlumno
+      AND m.seccion.id_seccion = :idSeccion
+    """)
+long contarPorAlumnoYSeccion(
+        @Param("idAlumno") Integer idAlumno,
+        @Param("idSeccion") Integer idSeccion
+);
 }

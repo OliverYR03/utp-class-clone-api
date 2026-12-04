@@ -32,6 +32,7 @@ public class AlumnoREST {
     @Autowired
     private UsuarioService usuarioService;
 
+    
     @GetMapping("/me")
     public ResponseEntity<Optional<Alumno>> miPerfil(Authentication authentication) {
         String codigo = authentication.getName();      

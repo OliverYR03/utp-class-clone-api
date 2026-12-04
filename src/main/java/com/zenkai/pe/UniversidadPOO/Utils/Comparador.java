@@ -4,7 +4,7 @@ import java.util.Comparator;
 import java.util.function.Function;
 /**
  *
- * @author Oliver Cavsa
+ * @author Jordan Arroyop
  */
 public class Comparador<T, U> implements Comparator<T> {
 
